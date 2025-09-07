@@ -1,0 +1,45 @@
+﻿@model EntityLayer.Concrete.Address
+@{
+    ViewData["Title"] = "EditAddress";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+<div class="col-12 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Adres Bilgisi Güncelleme</h4>
+            <form class="forms-sample" method="post">
+                <div class="form-group">
+                    @Html.HiddenFor(x => x.AddressId)
+                    <label for="exampleInputName1">İl</label>
+                    <input type="text" class="form-control" placeholder="İl" asp-for="Description1">
+                    <span asp-validation-for="Description1" class="text-danger" style="font-size:13px;"></span>
+
+                </div>
+                <div class="form-group">
+                    <label for="exampleInputEmail3">Adres</label>
+                    <input type="text" class="form-control" placeholder="Adres" asp-for="Description2">
+                    <span asp-validation-for="Description2" class="text-danger" style="font-size:13px;"></span>
+
+                </div>
+                <div class="form-group">
+                    <label for="exampleInputEmail3">Mail Adresi</label>
+                    <input type="email" class="form-control" placeholder="Mail Adresi" asp-for="Description3">
+                    <span asp-validation-for="Description3" class="text-danger" style="font-size:13px;"></span>
+                </div>
+                <div class="form-group">
+                    <label for="exampleInputEmail3">Telefon Numarası</label>
+                    <input type="text" class="form-control" placeholder="Telefon Numarası" asp-for="Description4">
+                    <span asp-validation-for="Description4" class="text-danger" style="font-size:13px;"></span>
+                </div>
+                <div class="form-group">
+                    <label for="exampleInputEmail3">Harita</label>
+                    <input type="text" class="form-control" placeholder="Harita bilgisi" asp-for="Mapinfo">
+                    <span asp-validation-for="Mapinfo" class="text-danger" style="font-size:13px;"></span>
+                </div>
+              
+                <button type="submit" class="btn btn-primary text-white me-2" style="float: right;">Kaydet</button>
+            </form>
+        </div>
+    </div>
+</div>
+
